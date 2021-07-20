@@ -18,4 +18,7 @@ it was necessary to develop algorithms for processing the real signal
 without using already designed, because access to them is closed,
 and it is impossible to modify or configure them for your device.
 
+## General scheme of the material signal processing system
+
+
 
